@@ -1,9 +1,11 @@
 import React from 'react'
 import StoryCard from '../StoryCard'
-import stories from '../../data/stories'
+
 import latestArticles from '../../data/latestArticles'
+import { useNavigate } from 'react-router-dom'
 
 function LatestArticles() {
+  const navigate = useNavigate()
   return (
     <div>
       <section className="py-1 px-3 sm:px-6 max-w-7xl mx-auto mb-50">
@@ -11,7 +13,7 @@ function LatestArticles() {
         <h1 className="text-3xl md:text-4xl font-bold mb-8">អត្ថបទថ្មីៗ</h1>
         <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
             {latestArticles.map((article) => (
-          <StoryCard
+          <StoryCard onClick={() => navigate(`/articles/${article.id}`)}
             key={article.id}
             title={article.title}
             excerpt={article.excerpt}

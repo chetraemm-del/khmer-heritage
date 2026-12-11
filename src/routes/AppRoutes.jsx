@@ -7,6 +7,7 @@ import Culture from '../pages/Culture'
 import Articles from '../pages/Articles'
 import About from '../pages/About'
 import NotFound from '../components/NotFound'
+import ArticleDetail from "../pages/ArticleDetail"
 function AppRoutes() {
   return (
     <div>
@@ -17,6 +18,7 @@ function AppRoutes() {
           <Route path="/temples" element={<Temples />} />
           <Route path="/culture" element={<Culture />} />
           <Route path="/articles" element={<Articles />} />
+          <Route path="/articles/:id" element={<ArticleDetail />} />
           <Route path="/about" element={<About />} />
           <Route path="*" element={<NotFound />} />
         </Route>

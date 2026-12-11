@@ -18,7 +18,10 @@ function Articles() {
 
   return matchesSearch && matchesCategory
 })
-  
+  const categories = [
+  "ទាំងអស់",
+  ...new Set(allArticles.map((article) => article.category)),
+]
   return (
     <div>
       <header className="relative overflow-hidden bg-heritage-primary px-5 py-12 text-white sm:px-8 sm:py-16 lg:px-10">
@@ -67,11 +70,11 @@ function Articles() {
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
               >
-                <option value="ទាំងអស់">ទាំងអស់</option>
-                <option value="ប្រាសាទបុរាណ">ប្រាសាទបុរាណ</option>
-                <option value="វប្បធម៌">វប្បធម៌</option>
-                <option value="សិល្បៈ">សិល្បៈ</option>
-                <option value="ប្រពៃណី">ប្រពៃណី</option>
+                {categories.map((cat) => (
+                  <option key={cat} value={cat}>
+                    {cat}
+                  </option>
+                ))}
               </select>
             </div>
           </div>

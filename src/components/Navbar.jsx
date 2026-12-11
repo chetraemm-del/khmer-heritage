@@ -1,42 +1,45 @@
 import React from "react";
 import logo from "../assets/logo.png";
 import { MdClose, MdMenu } from "react-icons/md";
+import { NavLink } from "react-router-dom";
 
 function Navbar() {
   const navLinks = [
-    "ទំព័រដើម",
-    "ប្រវត្តិសាស្ត្រ",
-    "ប្រាសាទបុរាណ",
-    "វប្បធម៌",
-    "អត្ថបទ",
-    "អំពីយើង",
+    { label: "ទំព័រដើម", to: "/" },
+    { label: "ប្រវត្តិសាស្ត្រ", to: "/history" },
+    { label: "ប្រាសាទបុរាណ", to: "/temples" },
+    { label: "វប្បធម៌", to: "/culture" },
+    { label: "អត្ថបទ", to: "/articles" },
+    { label: "អំពីយើង", to: "/about" },
   ];
   const [isOpen, setIsOpen] = React.useState(false);
-  const [activeLink, setActiveLink] = React.useState("ទំព័រដើម");
 
   return (
     <header className="relative z-50 bg-heritage-bg/95">
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-10 text-heritage-text">
-        <a href="#" aria-label="Khmer Heritage home" className="flex shrink-0 items-center">
+        <NavLink to="/" aria-label="Khmer Heritage home" className="flex shrink-0 items-center">
           <img
             src={logo}
             alt="Khmer Heritage"
             className="h-auto w-28 sm:w-36 lg:w-40"
           />
-        </a>
+        </NavLink>
 
         <ul className="hidden lg:flex items-center gap-6 xl:gap-10 text-base xl:text-lg font-semibold">
-          {navLinks.map((link, index) => (
-            <li
-              key={index}
-              onClick={() => setActiveLink(link)}
-              className={`cursor-pointer transition-colors duration-300 ${
-                activeLink === link
-                  ? "text-heritage-accent underline underline-offset-8"
-                  : "text-heritage-text hover:text-heritage-accent"
-              }`}
-            >
-              {link}
+          {navLinks.map((link) => (
+            <li key={link.to}>
+              <NavLink
+                to={link.to}
+                className={({ isActive }) =>
+                  `cursor-pointer transition-colors duration-300 ${
+                    isActive
+                      ? "text-heritage-accent underline underline-offset-8"
+                      : "text-heritage-text hover:text-heritage-accent"
+                  }`
+                }
+              >
+                {link.label}
+              </NavLink>
             </li>
           ))}
         </ul>
@@ -65,20 +68,21 @@ function Navbar() {
             }`}
       >
         <ul className="flex flex-col p-3 text-heritage-text text-base font-semibold">
-          {navLinks.map((link, index) => (
-            <li
-              key={index}
-              onClick={() => {
-                setActiveLink(link);
-                setIsOpen(false);
-              }}
-              className={`cursor-pointer rounded-lg px-4 py-3 transition-colors duration-300 ${
-                activeLink === link
-                  ? "text-heritage-accent underline underline-offset-8"
-                  : "hover:text-heritage-accent"
-              }`}
-            >
-              {link}
+          {navLinks.map((link) => (
+            <li key={link.to}>
+              <NavLink
+                to={link.to}
+                onClick={() => setIsOpen(false)}
+                className={({ isActive }) =>
+                  `block cursor-pointer rounded-lg px-4 py-3 transition-colors duration-300 ${
+                    isActive
+                      ? "text-heritage-accent underline underline-offset-8"
+                      : "hover:text-heritage-accent"
+                  }`
+                }
+              >
+                {link.label}
+              </NavLink>
             </li>
           ))}
         </ul>

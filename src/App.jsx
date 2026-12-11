@@ -1,14 +1,11 @@
 
-import Navbar from './components/Navbar'
-import Home from './components/home/Home'
-import Footer from './components/common/Footer'
+import AppRoutes from './routes/AppRoutes'
+
 
 function App() {
   return (
     <>
-     <Navbar />
-     <Home />
-     <Footer />
+     <AppRoutes />
     </>
   )
 }

@@ -1,0 +1,28 @@
+import MainLayout from "../layouts/MainLayout"
+import Home from '../components/home/Home'
+import { Route, Routes } from 'react-router-dom'
+import History from '../pages/History'
+import Temples from '../pages/Temples'
+import Culture from '../pages/Culture'
+import Articles from '../pages/Articles'
+import About from '../pages/About'
+import NotFound from '../components/NotFound'
+function AppRoutes() {
+  return (
+    <div>
+      <Routes>
+        <Route element={<MainLayout />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/history" element={<History />} />
+          <Route path="/temples" element={<Temples />} />
+          <Route path="/culture" element={<Culture />} />
+          <Route path="/articles" element={<Articles />} />
+          <Route path="/about" element={<About />} />
+          <Route path="*" element={<NotFound />} />
+        </Route>
+      </Routes>
+    </div>
+  );
+}
+
+export default AppRoutes;

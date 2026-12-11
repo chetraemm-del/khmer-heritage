@@ -15,13 +15,17 @@ function Navbar() {
   const [activeLink, setActiveLink] = React.useState("ទំព័រដើម");
 
   return (
-    <div className="relative">
-      <nav className="flex items-center justify-between h-20 px-6 md:px-10 text-heritage-text">
-        <div>
-          <img src={logo} width={90} alt="Khmer Heritage" />
-        </div>
+    <header className="relative z-50 bg-heritage-bg/95">
+      <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-10 text-heritage-text">
+        <a href="#" aria-label="Khmer Heritage home" className="flex shrink-0 items-center">
+          <img
+            src={logo}
+            alt="Khmer Heritage"
+            className="h-auto w-28 sm:w-36 lg:w-40"
+          />
+        </a>
 
-        <ul className="hidden md:flex items-center gap-8 lg:gap-12 text-lg font-semibold">
+        <ul className="hidden lg:flex items-center gap-6 xl:gap-10 text-base xl:text-lg font-semibold">
           {navLinks.map((link, index) => (
             <li
               key={index}
@@ -37,12 +41,12 @@ function Navbar() {
           ))}
         </ul>
 
-        <div className="md:hidden">
+        <div className="lg:hidden">
           <button
             onClick={() => setIsOpen(!isOpen)}
             aria-label={isOpen ? "Close menu" : "Open menu"}
             aria-expanded={isOpen}
-            className="text-heritage-text hover:text-heritage-accent text-2xl"
+            className="flex h-11 w-11 items-center justify-center rounded-full text-heritage-text text-3xl transition-colors hover:bg-heritage-accent/10 hover:text-heritage-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-heritage-accent"
           >
             {isOpen ? <MdClose /> : <MdMenu />}
           </button>
@@ -50,8 +54,9 @@ function Navbar() {
       </nav>
 
       <div
-        className={`absolute top-full right-4 md:hidden z-50
-            bg-heritage-bg shadow-lg rounded-lg
+        className={`absolute inset-x-4 top-[calc(100%-0.5rem)] z-50 lg:hidden
+            bg-heritage-bg shadow-xl border border-heritage-primary/10 rounded-xl
+            sm:left-auto sm:right-6 sm:w-80
             transition-all duration-300 ease-out
             ${
               isOpen
@@ -59,7 +64,7 @@ function Navbar() {
                 : "opacity-0 -translate-y-2 invisible"
             }`}
       >
-        <ul className="flex flex-col gap-6 p-6 text-heritage-text text-lg font-semibold">
+        <ul className="flex flex-col p-3 text-heritage-text text-base font-semibold">
           {navLinks.map((link, index) => (
             <li
               key={index}
@@ -67,7 +72,7 @@ function Navbar() {
                 setActiveLink(link);
                 setIsOpen(false);
               }}
-              className={`cursor-pointer transition-colors duration-300 ${
+              className={`cursor-pointer rounded-lg px-4 py-3 transition-colors duration-300 ${
                 activeLink === link
                   ? "text-heritage-accent underline underline-offset-8"
                   : "hover:text-heritage-accent"
@@ -78,7 +83,7 @@ function Navbar() {
           ))}
         </ul>
       </div>
-    </div>
+    </header>
   );
 }
 

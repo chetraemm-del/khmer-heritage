@@ -15,4 +15,5 @@ body {
   font-family: var(--font-khmer-serif);
   background-color: #F8F5EF;
   color: #292723;
+  overflow-x: hidden;
 }

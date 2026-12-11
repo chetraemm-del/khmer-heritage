@@ -1,14 +1,12 @@
-import { useState } from 'react'
+
 import Navbar from './components/Navbar'
-import Hero from './components/home/Hero'
-import FeaturedStories from './components/home/FeaturedStories'
+import Home from './components/home/Home'
 
 function App() {
   return (
     <>
      <Navbar />
-     <Hero/>
-     <FeaturedStories/>
+     <Home />
     </>
   )
 }

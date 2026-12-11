@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-heritage-bg: #F8F5EF;
+  --color-heritage-primary: #49372B;
+  --color-heritage-gold: #B38A45;
+  --color-heritage-text: #292723;
+  --color-heritage-accent: #A6533B;
+}
+
+body {
+  font-family: "Kantumruy Pro", sans-serif;
+  background-color: #F8F5EF;
+  color: #292723;
+}

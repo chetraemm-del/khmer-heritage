@@ -1,9 +1,11 @@
 import { Link, useParams } from 'react-router-dom'
 import latestArticles from '../data/latestArticles'
+import stories from '../data/stories'
 
 function ArticleDetail() {
   const { id } = useParams()
-  const article = latestArticles.find((item) => item.id === Number(id))
+  const allArticles = [...latestArticles, ...stories]
+  const article = allArticles.find((item) => item.id === Number(id))
 
   if (!article) {
     return (

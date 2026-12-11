@@ -1,15 +1,18 @@
 @import "tailwindcss";
 
+
 @theme {
   --color-heritage-bg: #F8F5EF;
   --color-heritage-primary: #49372B;
   --color-heritage-gold: #B38A45;
   --color-heritage-text: #292723;
   --color-heritage-accent: #A6533B;
+    --font-khmer-serif: "Noto Serif Khmer", serif;
 }
 
 body {
   font-family: "Kantumruy Pro", sans-serif;
+  font-family: var(--font-khmer-serif);
   background-color: #F8F5EF;
   color: #292723;
 }

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 
 function Hero() {
   return (
@@ -17,12 +18,15 @@ function Hero() {
           ស្វែងយល់ពីប្រវត្តិសាស្ត្រដ៏រុងរឿង ស្ថាបត្យកម្មប្រាសាទបុរាណ និងវប្បធម៌ដ៏សម្បូរបែបរបស់កម្ពុជា។ ស្វែងរកចំណេះដឹង និងស្វែងយល់ពីតម្លៃនៃមរតកដូនតាខ្មែរ ដែលបន្សល់ទុកសម្រាប់មនុស្សជំនាន់ក្រោយ។
         </p>
         <div className="mt-6 flex flex-col sm:flex-row gap-3 sm:gap-4 font-serif">
+            <Link to = "/about">
             <button className="w-full sm:w-auto bg-amber-500 text-black px-6 py-3 rounded-md font-semibold hover:bg-amber-600 transform transition duration-300 hover:scale-[1.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
               ស្វែងយល់បន្ថែម
-            </button>
+            </button></Link>
+            <Link to = "articles">
             <button className="w-full sm:w-auto bg-transparent border border-white text-white px-6 py-3 rounded-md font-semibold hover:bg-white/20 transform transition duration-300 hover:scale-[1.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
               អានអត្ថបទ
             </button>
+            </Link>
         </div>
       </div>
     </section>

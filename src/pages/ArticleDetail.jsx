@@ -3,11 +3,17 @@ import latestArticles from "../data/latestArticles";
 import stories from "../data/stories";
 import { useBookmarks } from "../context/BookmarkContext";
 import { CiBookmark, CiBookmarkCheck } from "react-icons/ci";
+import StoryCard from "../components/StoryCard";
 
 function ArticleDetail() {
   const { id } = useParams();
   const allArticles = [...latestArticles, ...stories];
   const article = allArticles.find((item) => item.id === Number(id));
+  const relatedArticles = article
+  ? allArticles.filter(
+      (ar) => ar.category === article.category && ar.id !== article.id
+    )
+  : [];
   const { bookmarks, addBookmark, removeBookmark } = useBookmarks();
   const isBookmarked = article ? bookmarks.includes(article.id) : false;
 
@@ -89,6 +95,27 @@ function ArticleDetail() {
             {article.description}
           </p>
         </section>
+      </div>
+      <div>
+        <section className="py-1 px-3 sm:px-6 max-w-7xl mx-auto mb-50">
+        <div className="max-w-7xl mx-auto px-0 md:px-10">
+        <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-8">អត្ថបទស្រដៀងគ្នា</h1>
+        <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
+            {relatedArticles.map((article) => (
+          <StoryCard 
+            key={article.id}
+            title={article.title}
+            excerpt={article.excerpt}
+            image={article.image}
+            category={article.category}
+            className="object-top"
+            compact
+            id={article.id}
+          />
+        ))}
+        </div>
+      </div>
+    </section>
       </div>
     </article>
   );

@@ -19,13 +19,10 @@ function Temple() {
         <div className="absolute inset-0 bg-[url('/images/angkor-wat-hero.jpg')] bg-cover bg-center opacity-20" />
         <div className="relative mx-auto max-w-4xl ml-10">
           <h1 className="mt-3 text-3xl font-bold leading-tight sm:text-4xl md:text-5xl">
-            ប្រវត្តិសាស្ត្រ
+            ប្រាសាទបុរាណ
           </h1>
           <p className="mt-5 max-w-3xl text-base leading-8 text-white/85 sm:text-lg">
-            ស្វែងយល់ពីដំណើរប្រវត្តិសាស្ត្រដ៏សម្បូរបែបរបស់កម្ពុជា ចាប់ពីសម័យបុរាណ
-            ការកកើតអាណាចក្រខ្មែរ រហូតដល់សម័យបច្ចុប្បន្ន។
-            ស្វែងយល់ពីព្រឹត្តិការណ៍សំខាន់ៗ ព្រះមហាក្សត្រ និងមរតកដ៏មានតម្លៃ
-            ដែលបានចារទុកក្នុងប្រវត្តិសាស្ត្រជាតិ។
+            ប្រាសាទបុរាណខ្មែរជាសម្បត្តិបេតិកភណ្ឌដ៏មានតម្លៃ ដែលបង្ហាញពីភាពរុងរឿងនៃអរិយធម៌ សិល្បៈ និងជំនឿរបស់ដូនតា។ សូមស្វែងយល់ពីប្រាសាទដ៏អស្ចារ្យ ដូចជា អង្គរវត្ត បាយ័ន និងប្រាសាទបុរាណជាច្រើនទៀតនៅទូទាំងប្រទេសកម្ពុជា។
           </p>
         </div>
       </header>

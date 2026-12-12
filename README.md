@@ -1,16 +1,116 @@
-# React + Vite
+# 🏛️ Khmer Heritage
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Khmer Heritage** គឺជាគេហទំព័រដែលបង្កើតឡើងក្នុងគោលបំណងចែករំលែកចំណេះដឹងអំពីប្រវត្តិសាស្ត្រ អរិយធម៌ វប្បធម៌ និងមរតកដ៏មានតម្លៃរបស់ប្រទេសកម្ពុជា។
 
-Currently, two official plugins are available:
+គេហទំព័រនេះផ្ដោតលើការបង្ហាញខ្លឹមសារជាភាសាខ្មែរ តាមរយៈការរចនាបែប Modern Editorial ដែលមានភាពសាមញ្ញ ស្រស់ស្អាត និងងាយស្រួលក្នុងការអាន។ អ្នកប្រើប្រាស់អាចស្វែងយល់អំពីប្រាសាទបុរាណ ប្រវត្តិសាស្ត្រ សិល្បៈ និងប្រពៃណីខ្មែរតាមរយៈអត្ថបទ និងរូបភាព។
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://khmer-heritage-dusky.vercel.app
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🎯 គោលបំណងគម្រោង
 
-## Expanding the Oxlint configuration
+- ចែករំលែកចំណេះដឹងអំពីប្រវត្តិសាស្ត្រ និងអរិយធម៌ខ្មែរ។
+- បង្ហាញពីភាពសម្បូរបែបនៃវប្បធម៌ និងសិល្បៈប្រពៃណីខ្មែរ។
+- បង្កើតវេទិកាអានអត្ថបទដែលមានរចនាបថស្អាត និងងាយស្រួលប្រើប្រាស់។
+- លើកកម្ពស់ការយល់ដឹង និងការចាប់អារម្មណ៍របស់យុវជនចំពោះមរតកវប្បធម៌ជាតិ។
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## ✨ មុខងារសំខាន់ៗ
+
+- **ទំព័រដើម (Home):** បង្ហាញអត្ថបទពិសេស និងអត្ថបទថ្មីៗ។
+- **ប្រវត្តិសាស្ត្រ (History):** ស្វែងយល់អំពីប្រវត្តិសាស្ត្រខ្មែរ។
+- **ប្រាសាទ (Temples):** បង្ហាញព័ត៌មានអំពីប្រាសាទបុរាណខ្មែរ។
+- **វប្បធម៌ (Culture):** ស្វែងយល់អំពីវប្បធម៌ និងសិល្បៈខ្មែរ។
+- **អត្ថបទលម្អិត (Article Detail):** អានខ្លឹមសារអត្ថបទនីមួយៗ។
+- **ស្វែងរក និងចម្រោះអត្ថបទ (Search & Filter):** ស្វែងរកអត្ថបទតាមចំណងជើង និងប្រភេទ។
+- **រក្សាទុកអត្ថបទ (Bookmark):** អាចរក្សាទុកអត្ថបទដែលចូលចិត្ត។
+- **អត្ថបទដែលបានរក្សាទុក (Saved Articles):** បង្ហាញអត្ថបទដែលអ្នកប្រើប្រាស់បាន Bookmark។
+- **អត្ថបទពាក់ព័ន្ធ (Related Articles):** ណែនាំអត្ថបទដែលមានប្រភេទទាក់ទងគ្នា។
+- **អំពីគម្រោង (About):** បង្ហាញព័ត៌មានអំពីគេហទំព័រ។
+- **ទំនាក់ទំនង (Contact):** ផ្ដល់ព័ត៌មានសម្រាប់ទំនាក់ទំនង។
+
+## 🛠️ បច្ចេកវិទ្យាដែលបានប្រើប្រាស់
+
+| ផ្នែក | បច្ចេកវិទ្យា |
+|---|---|
+| Frontend | React.js |
+| Styling | Tailwind CSS |
+| Build Tool | Vite |
+| Routing | React Router DOM |
+| Icons | React Icons |
+| State Management | React Context API |
+| Data Persistence | LocalStorage |
+| Language | JavaScript |
+
+## 🎨 ការរចនា
+
+គម្រោងនេះប្រើប្រាស់រចនាបថ **Modern Editorial Design** ដោយផ្ដោតលើភាពសាមញ្ញ ភាពងាយស្រួលក្នុងការអាន និងអត្តសញ្ញាណវប្បធម៌ខ្មែរ។
+
+ពណ៌សំខាន់ៗ៖
+
+- Background: `#F8F5EF`
+- Primary: `#49372B`
+- Gold: `#B38A45`
+- Text: `#292723`
+- Accent: `#A6533B`
+
+Font: **Kantumruy Pro**
+
+## 🚀 របៀបដំណើរការគម្រោង
+
+### ១. Clone Repository
+
+```bash
+git clone https://github.com/chetraemm-del/khmer-heritage
+```
+
+### ២. ចូលទៅក្នុង Project Folder
+
+```bash
+cd khmer-heritage
+```
+
+### ៣. ដំឡើង Dependencies
+
+```bash
+npm install
+```
+
+### ៤. ដំណើរការ Project
+
+```bash
+npm run dev
+```
+
+បន្ទាប់មកបើក Browser ហើយចូលទៅកាន់ URL ដែល Vite បានបង្ហាញក្នុង Terminal ជាទូទៅគឺ៖
+
+```text
+http://localhost:5173
+```
+
+## 📁 Project Structure
+
+```text
+khmer-heritage/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── context/
+│   ├── data/
+│   ├── layouts/
+│   ├── pages/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── index.html
+├── package.json
+└── README.md
+```
+
+
+## 👨‍💻 អ្នកបង្កើត
+
+គម្រោងនេះត្រូវបានបង្កើតឡើងជាគម្រោងអនុវត្តផ្ទាល់ខ្លួន ដើម្បីពង្រឹងជំនាញ Frontend Development ជាមួយ React.js និង Tailwind CSS ព្រមទាំងស្វែងយល់បន្ថែមអំពីការរចនា និងអភិវឌ្ឍគេហទំព័រ។
+
+**បង្កើតដោយ៖** Chhum Chetra

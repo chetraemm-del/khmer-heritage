@@ -3,7 +3,7 @@ function About() {
     <div>
       <header className="relative overflow-hidden bg-heritage-primary px-5 py-12 text-white sm:px-8 sm:py-16 lg:px-10">
         <div className="absolute inset-0 bg-[url('/images/arpsara-about.jpg')] bg-cover bg-top opacity-50" />
-        <div className="absolute inset-0 bg-black/40"></div>
+        <div className="absolute inset-0 bg-black/30"></div>
         <div className="relative mx-auto max-w-4xl">
           <h1 className="text-3xl font-bold leading-tight sm:text-4xl md:text-5xl">
             អំពី Khmer Heritage
@@ -14,7 +14,7 @@ function About() {
             និងប្រពៃណីដ៏សម្បូរបែបរបស់ខ្មែរ។
           </p>
           <p className="mt-4 max-w-3xl text-base leading-8 text-white/85 sm:text-lg">
-            បេសកកម្មរបស់យើង គឺថែរក្សា និងផ្សព្វផ្សាយមរតកខ្មែរ
+            គោលបំណងរបស់គេហទំព័រ គឺថែរក្សា និងផ្សព្វផ្សាយមរតកខ្មែរ
             ដើម្បីឱ្យមនុស្សជំនាន់ក្រោយអាចស្វែងយល់ ស្រឡាញ់
             និងបន្តចូលរួមថែរក្សាអត្តសញ្ញាណជាតិរបស់យើង។
           </p>

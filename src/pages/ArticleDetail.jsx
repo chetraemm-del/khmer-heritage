@@ -1,12 +1,24 @@
 import { Link, useParams } from 'react-router-dom'
 import latestArticles from '../data/latestArticles'
 import stories from '../data/stories'
+import { useBookmarks } from '../context/BookmarkContext'
 
 function ArticleDetail() {
   const { id } = useParams()
   const allArticles = [...latestArticles, ...stories]
   const article = allArticles.find((item) => item.id === Number(id))
+  const { bookmarks, addBookmark, removeBookmark } = useBookmarks()
+  const isBookmarked = article
+  ? bookmarks.includes(article.id)
+  : false
 
+const handleBookmark = () => {
+  if (isBookmarked) {
+    removeBookmark(article.id)
+  } else {
+    addBookmark(article.id)
+  }
+}
   if (!article) {
     return (
       <section className="flex min-h-[60vh] flex-col items-center justify-center px-5 text-center">
@@ -39,6 +51,12 @@ function ArticleDetail() {
           <p className="mt-5 max-w-3xl text-base leading-8 text-white/85 sm:text-lg">
             {article.excerpt}
           </p>
+          <button
+  onClick={handleBookmark}
+  className={`mt-3 w-auto px-3 py-1.5 text-xs sm:px-4 sm:py-2 sm:text-base rounded-md ${isBookmarked ? "bg-red-600 text-white" : "bg-heritage-gold text-white"}`}
+>
+  {isBookmarked ? "Remove Bookmark" : "Add Bookmark"}
+</button>
         </div>
       </header>
 
@@ -47,7 +65,7 @@ function ArticleDetail() {
           <img
             src={article.image}
             alt={article.title}
-            className="aspect-4/3 w-full rounded-xl object-cover shadow-md"
+            className=" w-full rounded-xl object-cover shadow-md"
           />
           <figcaption className="mt-3 text-center text-sm text-gray-600">
             រូបភាព៖ {article.title}

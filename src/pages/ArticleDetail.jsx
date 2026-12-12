@@ -91,7 +91,7 @@ function ArticleDetail() {
           <h2 className="text-2xl font-bold text-heritage-primary">
             សេចក្ដីពិពណ៌នា
           </h2>
-          <p className="mt-4 whitespace-pre-line text-base leading-8 text-heritage-text">
+          <p className="mt-4 whitespace-pre-line text-[13px] md:text-base leading-8 text-heritage-text">
             {article.description}
           </p>
         </section>

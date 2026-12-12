@@ -11,14 +11,14 @@ const latestArticles = [
     id : 8,
     title: "របាំប្រពៃណីខ្មែរ",
     category: "វប្បធម៌",
-    image: "/images/stories/khmer-traditional-dance.jpg",
+    image: "/images/stories/khmer-traditional-dance.jpeg",
     excerpt: "ស្វែងយល់ពីសិល្បៈរបាំខ្មែរ កាយវិការ សម្លៀកបំពាក់ និងអត្ថន័យដែលបង្ហាញពីអត្តសញ្ញាណជាតិ។",
     description: "អត្ថបទលម្អិតអំពីសិល្បៈរបាំខ្មែរ..."
   },{
     id: 9,
     title: "សិល្បៈចម្លាក់ខ្មែរ",
     category: "សិល្បៈ",
-    image: "/images/stories/khmer-sculpture.jpg",
+    image: "/images/stories/khmer-sculpture.png",
     excerpt: "ស្វែងយល់ពីភាពល្អិតល្អន់នៃចម្លាក់ខ្មែរ និងរបៀបដែលសិល្បៈបុរាណបានបង្ហាញពីជំនឿ និងជីវិតសង្គម។",
     description: "អត្ថបទលម្អិតអំពីចម្លាក់ខ្មែរ..."
   },{

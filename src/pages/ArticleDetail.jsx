@@ -75,19 +75,19 @@ function ArticleDetail() {
         </div>
       </header>
 
-      <div className="mx-auto grid max-w-6xl gap-8 px-5 py-10 sm:px-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] md:gap-12 md:py-16 lg:px-10">
+      <div className="mx-auto max-w-4xl px-5 py-10 sm:px-8 md:py-12 lg:px-10">
         <figure>
           <img
             src={article.image}
             alt={article.title}
-            className=" w-full rounded-xl object-cover shadow-md"
+            className="aspect-[16/9] w-full rounded-xl object-cover shadow-md"
           />
           <figcaption className="mt-3 text-center text-sm text-gray-600">
             រូបភាព៖ {article.title}
           </figcaption>
         </figure>
 
-        <section>
+        <section className="mt-8">
           <h2 className="text-2xl font-bold text-heritage-primary">
             សេចក្ដីពិពណ៌នា
           </h2>
@@ -96,27 +96,25 @@ function ArticleDetail() {
           </p>
         </section>
       </div>
-      <div>
-        <section className="py-1 px-3 sm:px-6 max-w-7xl mx-auto mb-50">
-        <div className="max-w-7xl mx-auto px-0 md:px-10">
-        <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-8">អត្ថបទស្រដៀងគ្នា</h1>
-        <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
+      <section className="mx-auto mt-8 max-w-7xl px-5 pb-12 sm:px-8 lg:px-10">
+        <h2 className="mb-8 text-2xl font-bold sm:text-3xl md:text-4xl">
+          អត្ថបទស្រដៀងគ្នា
+        </h2>
+        <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
             {relatedArticles.map((article) => (
-          <StoryCard 
-            key={article.id}
-            title={article.title}
-            excerpt={article.excerpt}
-            image={article.image}
-            category={article.category}
-            className="object-top"
-            compact
-            id={article.id}
-          />
-        ))}
+              <StoryCard
+                key={article.id}
+                title={article.title}
+                excerpt={article.excerpt}
+                image={article.image}
+                category={article.category}
+                className="object-top"
+                compact
+                id={article.id}
+              />
+            ))}
         </div>
-      </div>
-    </section>
-      </div>
+      </section>
     </article>
   );
 }

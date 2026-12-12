@@ -10,6 +10,7 @@ function Footer() {
   const articleLinks = [
     { label: "អត្ថបទថ្មីៗ", to: "/articles" },
     { label: "អំពីយើង", to: "/about" },
+    { label: "ទំនាក់ទំនង", to: "/contact" },
   ];
 
   return (

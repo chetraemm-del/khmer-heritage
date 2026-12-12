@@ -14,6 +14,7 @@ function Navbar() {
   { label: "អត្ថបទ", to: "/articles" },
   { label: `អត្ថបទដែលបានរក្សាទុក (${bookmarks.length})`, to: "/saved-articles" },
   { label: "អំពីយើង", to: "/about" },
+  { label: "ទំនាក់ទំនង", to: "/contact" },
 ];
   const [isOpen, setIsOpen] = React.useState(false);
   

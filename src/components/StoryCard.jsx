@@ -39,7 +39,7 @@ function StoryCard({
           {category}
         </p>
         <h3
-          className={`${compact ? "text-base sm:text-xl" : "text-xl"} font-bold mt-2`}
+          className={`${compact ? "text-base sm:text-xl" : "text-xl"} font-bold mt-2 line-clamp-1`}
         >
           {title}
         </h3>

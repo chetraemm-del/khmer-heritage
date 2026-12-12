@@ -3,11 +3,13 @@ import stories from "../data/stories";
 import StoryCard from "../components/StoryCard";
 import latestArticles from "../data/latestArticles";
 import { FaSearch } from "react-icons/fa";
+import articles from "../data/articles";
 
 function Articles() {
-  const allArticles = [...latestArticles, ...stories];
+  const allArticles = [...latestArticles, ...stories,...articles];
   const [search, setSearch] = React.useState("");
   const [category, setCategory] = React.useState("ទាំងអស់");
+  const [visibleCount, setVisibleCount] = React.useState(8);
   const filteredArticles = allArticles.filter((article) => {
   const matchesSearch = article.title
     .toLowerCase()
@@ -56,7 +58,10 @@ function Articles() {
                 className="w-full rounded-xl border-0 bg-transparent px-4 py-3 text-heritage-text outline-none placeholder:text-gray-400 focus:ring-0"
                 type="search"
                 value={search}
-                onChange={(e) => setSearch(e.target.value)}
+                onChange={(e) => {
+                  setSearch(e.target.value);
+                  setVisibleCount(8);
+                }}
                 placeholder="ស្វែងរកអត្ថបទ..."
               />
             </div>
@@ -68,7 +73,10 @@ function Articles() {
                 id="article-category"
                 className="rounded-xl border border-gray-300 bg-white py-3 px-4 text-heritage-text outline-none focus:ring-2 focus:ring-heritage-gold/25"
                 value={category}
-                onChange={(e) => setCategory(e.target.value)}
+                onChange={(e) => {
+                  setCategory(e.target.value);
+                  setVisibleCount(8);
+                }}
               >
                 {categories.map((cat) => (
                   <option key={cat} value={cat}>
@@ -84,7 +92,7 @@ function Articles() {
             </p>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6">
-              {filteredArticles.map((article) => (
+              {filteredArticles.slice(0, visibleCount).map((article) => (
                 <StoryCard
                   key={article.id}
                   title={article.title}
@@ -96,6 +104,17 @@ function Articles() {
                   id={article.id}
                 />
               ))}
+            </div>
+          )}
+          {filteredArticles.length > visibleCount && (
+            <div className="mt-10 text-center">
+              <button
+                type="button"
+                className="rounded-xl bg-heritage-primary px-6 py-3 font-semibold text-white transition hover:bg-heritage-primary/90 focus:outline-none focus:ring-2 focus:ring-heritage-gold focus:ring-offset-2"
+                onClick={() => setVisibleCount((count) => count + 8)}
+              >
+                មើលន្ថែម
+              </button>
             </div>
           )}
         </div>

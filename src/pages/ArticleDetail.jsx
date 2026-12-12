@@ -4,10 +4,11 @@ import stories from "../data/stories";
 import { useBookmarks } from "../context/BookmarkContext";
 import { CiBookmark, CiBookmarkCheck } from "react-icons/ci";
 import StoryCard from "../components/StoryCard";
+import articles from "../data/articles";
 
 function ArticleDetail() {
   const { id } = useParams();
-  const allArticles = [...latestArticles, ...stories];
+  const allArticles = [...latestArticles, ...stories,...articles];
   const article = allArticles.find((item) => item.id === Number(id));
   const relatedArticles = article
   ? allArticles.filter(

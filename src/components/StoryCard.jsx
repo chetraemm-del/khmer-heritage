@@ -51,7 +51,7 @@ function StoryCard({
           onClick={handleBookmark}
           className={`mt-3 w-auto px-3 py-1.5 text-xs sm:px-4 sm:py-2 sm:text-base rounded-md ${isBookmarked ? "bg-red-600 text-white" : "bg-heritage-primary text-white"}`}
         >
-          {isBookmarked ? "Remove Bookmark" : "Add Bookmark"}
+          {isBookmarked ? "Saved" : "Save"}
         </button>
       </div>
     </div>

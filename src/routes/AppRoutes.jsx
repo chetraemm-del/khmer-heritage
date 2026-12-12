@@ -8,6 +8,7 @@ import Articles from '../pages/Articles'
 import About from '../pages/About'
 import NotFound from '../components/NotFound'
 import ArticleDetail from "../pages/ArticleDetail"
+import SavedArticles from "../pages/SavedArticles"
 function AppRoutes() {
   return (
     <div>
@@ -20,6 +21,7 @@ function AppRoutes() {
           <Route path="/articles" element={<Articles />} />
           <Route path="/articles/:id" element={<ArticleDetail />} />
           <Route path="/about" element={<About />} />
+          <Route path="/saved-articles" element={<SavedArticles />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

@@ -5,13 +5,14 @@ import { NavLink } from "react-router-dom";
 
 function Navbar() {
   const navLinks = [
-    { label: "ទំព័រដើម", to: "/" },
-    { label: "ប្រវត្តិសាស្ត្រ", to: "/history" },
-    { label: "ប្រាសាទបុរាណ", to: "/temples" },
-    { label: "វប្បធម៌", to: "/culture" },
-    { label: "អត្ថបទ", to: "/articles" },
-    { label: "អំពីយើង", to: "/about" },
-  ];
+  { label: "ទំព័រដើម", to: "/" },
+  { label: "ប្រវត្តិសាស្ត្រ", to: "/history" },
+  { label: "ប្រាសាទបុរាណ", to: "/temples" },
+  { label: "វប្បធម៌", to: "/culture" },
+  { label: "អត្ថបទ", to: "/articles" },
+  { label: "អត្ថបទដែលបានរក្សាទុក", to: "/saved-articles" },
+  { label: "អំពីយើង", to: "/about" },
+];
   const [isOpen, setIsOpen] = React.useState(false);
 
   return (

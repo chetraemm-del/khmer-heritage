@@ -1,29 +1,32 @@
-import { Link, useParams } from 'react-router-dom'
-import latestArticles from '../data/latestArticles'
-import stories from '../data/stories'
-import { useBookmarks } from '../context/BookmarkContext'
+import { Link, useParams } from "react-router-dom";
+import latestArticles from "../data/latestArticles";
+import stories from "../data/stories";
+import { useBookmarks } from "../context/BookmarkContext";
+import { CiBookmark, CiBookmarkCheck } from "react-icons/ci";
 
 function ArticleDetail() {
-  const { id } = useParams()
-  const allArticles = [...latestArticles, ...stories]
-  const article = allArticles.find((item) => item.id === Number(id))
-  const { bookmarks, addBookmark, removeBookmark } = useBookmarks()
-  const isBookmarked = article
-  ? bookmarks.includes(article.id)
-  : false
+  const { id } = useParams();
+  const allArticles = [...latestArticles, ...stories];
+  const article = allArticles.find((item) => item.id === Number(id));
+  const { bookmarks, addBookmark, removeBookmark } = useBookmarks();
+  const isBookmarked = article ? bookmarks.includes(article.id) : false;
 
-const handleBookmark = () => {
-  if (isBookmarked) {
-    removeBookmark(article.id)
-  } else {
-    addBookmark(article.id)
-  }
-}
+  const handleBookmark = () => {
+    if (isBookmarked) {
+      removeBookmark(article.id);
+    } else {
+      addBookmark(article.id);
+    }
+  };
   if (!article) {
     return (
       <section className="flex min-h-[60vh] flex-col items-center justify-center px-5 text-center">
-        <h1 className="text-3xl font-bold text-heritage-primary">រកមិនឃើញអត្ថបទនេះទេ</h1>
-        <p className="mt-3 text-heritage-text">អត្ថបទដែលអ្នកកំពុងស្វែងរកមិនមានទេ ឬត្រូវបានដកចេញ។</p>
+        <h1 className="text-3xl font-bold text-heritage-primary">
+          រកមិនឃើញអត្ថបទនេះទេ
+        </h1>
+        <p className="mt-3 text-heritage-text">
+          អត្ថបទដែលអ្នកកំពុងស្វែងរកមិនមានទេ ឬត្រូវបានដកចេញ។
+        </p>
         <Link
           to="/articles"
           className="mt-6 rounded-md bg-heritage-accent px-5 py-3 font-semibold text-white transition-colors hover:bg-heritage-primary"
@@ -31,7 +34,7 @@ const handleBookmark = () => {
           ត្រឡប់ទៅអត្ថបទ
         </Link>
       </section>
-    )
+    );
   }
 
   return (
@@ -52,11 +55,17 @@ const handleBookmark = () => {
             {article.excerpt}
           </p>
           <button
-  onClick={handleBookmark}
-  className={`mt-3 w-auto px-3 py-1.5 text-xs sm:px-4 sm:py-2 sm:text-base rounded-md ${isBookmarked ? "bg-red-600 text-white" : "bg-heritage-gold text-white"}`}
->
-  {isBookmarked ? "Saved" : "Save"}
-</button>
+            onClick={handleBookmark}
+            aria-label={isBookmarked ? "Remove bookmark" : "Add bookmark"}
+            title={isBookmarked ? "Remove bookmark" : "Add bookmark"}
+            className={`mt-3 flex items-center justify-center rounded-full p-2 text-2xl transition-colors duration-300 ${
+              isBookmarked
+                ? "bg-red-100 text-red-600 hover:bg-red-200"
+                : "bg-heritage-gold text-heritage-primary hover:bg-heritage-primary hover:text-white"
+            }`}
+          >
+            {isBookmarked ? <CiBookmarkCheck /> : <CiBookmark />}
+          </button>
         </div>
       </header>
 
@@ -73,14 +82,16 @@ const handleBookmark = () => {
         </figure>
 
         <section>
-          <h2 className="text-2xl font-bold text-heritage-primary">សេចក្ដីពិពណ៌នា</h2>
+          <h2 className="text-2xl font-bold text-heritage-primary">
+            សេចក្ដីពិពណ៌នា
+          </h2>
           <p className="mt-4 whitespace-pre-line text-base leading-8 text-heritage-text">
             {article.description}
           </p>
         </section>
       </div>
     </article>
-  )
+  );
 }
 
-export default ArticleDetail
+export default ArticleDetail;

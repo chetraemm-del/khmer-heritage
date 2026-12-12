@@ -1,6 +1,7 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
 import { useBookmarks } from "../context/BookmarkContext";
+import { CiBookmark, CiBookmarkCheck } from "react-icons/ci";
 
 function StoryCard({
   id,
@@ -49,9 +50,15 @@ function StoryCard({
         </p>
         <button
           onClick={handleBookmark}
-          className={`mt-3 w-auto px-3 py-1.5 text-xs sm:px-4 sm:py-2 sm:text-base rounded-md ${isBookmarked ? "bg-red-600 text-white" : "bg-heritage-primary text-white"}`}
+          aria-label={isBookmarked ? "Remove bookmark" : "Add bookmark"}
+          title={isBookmarked ? "Remove bookmark" : "Add bookmark"}
+          className={`mt-3 flex items-center justify-center rounded-full p-2 text-2xl transition-colors duration-300 ${
+            isBookmarked
+              ? "bg-red-100 text-red-600 hover:bg-red-200"
+              : "bg-heritage-primary/10 text-heritage-primary hover:bg-heritage-primary hover:text-white"
+          }`}
         >
-          {isBookmarked ? "Saved" : "Save"}
+          {isBookmarked ? <CiBookmarkCheck /> : <CiBookmark />}
         </button>
       </div>
     </div>

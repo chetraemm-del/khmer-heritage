@@ -81,7 +81,7 @@ function ArticleDetail() {
           <img
             src={article.image}
             alt={article.title}
-            className="aspect-[16/9] w-full rounded-xl object-cover shadow-md"
+            className={`aspect-[16/9] w-full rounded-xl object-cover shadow-md ${article.className}`}
           />
           <figcaption className="mt-3 text-center text-sm text-gray-600">
             រូបភាព៖ {article.title}

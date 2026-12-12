@@ -5,10 +5,11 @@ import latestArticles from "../data/latestArticles";
 import stories from "../data/stories";
 import { CiBookmark } from "react-icons/ci";
 import { Link } from "react-router-dom";
+import articles from "../data/articles";
 
 function SavedArticles() {
   const { bookmarks } = useBookmarks();
-  const allArticles = [...latestArticles, ...stories];
+  const allArticles = [...latestArticles, ...stories,...articles];
   const savedArticles = allArticles.filter((article) =>
     bookmarks.includes(article.id),
   );

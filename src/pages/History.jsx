@@ -3,10 +3,11 @@ import StoryCard from "../components/StoryCard";
 import latestArticles from "../data/latestArticles";
 import stories from "../data/stories";
 import { FaSearch } from "react-icons/fa";
+import articles from "../data/articles";
 
 function History() {
   const [search, setSearch] = useState("");
-  const allArticles = [...latestArticles, ...stories];
+  const allArticles = [...latestArticles, ...stories,...articles];
   const historyArticles = allArticles.filter(
     (article) => article.category === "ប្រវត្តិសាស្ត្រ",
   );
